@@ -1,0 +1,109 @@
+PreRequisites :
+- install ollama 
+- install python>=3.12 <3.14
+
+### Resume Agent Tool
+The Resume Agent is a specialized module within Agent_tools that automates resume processing and management. It leverages AI agents to parse, extract, and organize resume data efficiently.
+
+**Key Components:**
+- `main.py` - Entry point for the resume agent application
+- `models.py` - Data models for resume structure and attributes
+- `resume_logic.py` - Core business logic for resume processing and analysis
+- `storage.py` - Database/file operations for persisting resume data
+- `resumes.csv` - Sample resume dataset for testing and demonstration
+
+**Features:**
+- Automated resume parsing and data extraction
+- Resume validation and quality checks
+- Structured data storage in CSV format
+- Integration with the broader Agent_tools ecosystem
+
+
+## Agent Tools
+- **Tool Registry**: Extensible system for registering and managing custom tools
+- **Built-in Tools**: File operations, API calls, data processing, and code execution
+- **Tool Validation**: Input/output schema validation and type checking
+
+## LLM Integration
+- **Supported Models**: OpenAI GPT-4, GPT-3.5, and other compatible LLMs via LangChain
+- **Configuration**: Environment-based API key management
+- **Streaming**: Real-time response streaming for interactive applications
+
+## Quick Start
+1. Clone the repository and install dependencies:
+    ```bash
+    pip install -r requirements.txt
+    ```
+2. Set your LLM API key:
+    ```bash
+    export OPENAI_API_KEY="your-api-key"
+    ```
+3. Run examples:
+    ```bash
+    python examples/basic_agent.py
+    ```
+4. Run tests:
+    ```bash
+    pytest tests/
+    ```
+
+## Overview
+A comprehensive toolkit for building and managing AI agents with extensible tool integration.
+
+## Project Structure
+```
+/Agent_tools
+├── src/                # Source code for the toolkit
+│   ├── agents/         # AI agent implementations
+│   ├── tools/          # Extensible tools for agents
+│   └── utils/          # Utility functions and helpers
+├── tests/              # Unit and integration tests
+├── docs/               # Documentation files
+├── examples/           # Example usage of the toolkit
+└── README.md           # Project overview and setup instructions
+```
+
+## Input for /optimize-resume:
+{
+  "user_id": "Name",
+  "job_description": "Python developer with FastAPI, LLM, and REST API experience, GEnAI",
+  "resume_text": "4.5+ years of experience in Python API development using FastAPI."
+}
+## output :
+{
+  "resume_id": "fd48bf9c-fe82-4562-92a5-6f804277eb05",
+  "status": "PENDING_APPROVAL",
+  "jd_analysis": {
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "LLM",
+      "REST API"
+    ],
+    "preferred_skills": [],
+    "responsibilities": [
+      "Developer"
+    ],
+    "keywords": [
+      "GEnAI"
+    ]
+  }
+}
+
+
+## Human Approval 
+ APi : /approve/{resume_id}
+ id: fd48bf9c-fe82-4562-92a5-6f804277eb05
+
+## output for /approve/{resume_id}: 
+ {
+  "resume_id": "fd48bf9c-fe82-4562-92a5-6f804277eb05",
+  "status": "COMPLETED",
+  "optimized_resume": "**Software Engineer**\n======================\n\n**Python Developer**\n\n* Designed and implemented multiple RESTful APIs using FastAPI, resulting in streamlined data exchange and improved system efficiency.\n* Utilized Python for API development, ensuring high performance and scalability in production environments.\n* Demonstrated expertise in building robust API endpoints, integrating with various data sources, and handling complex error scenarios.",
+  "match_score": 0
+}
+
+### 2 terminals 
+  1. run uvicorn 
+  2. run stremlit 
+  open streamlit and check 

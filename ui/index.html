@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume Agent</title>
+  <style>
+    body { font-family: Arial; margin: 40px; }
+    textarea { width: 100%; height: 120px; margin-bottom: 10px; }
+    button { padding: 10px 20px; margin-top: 10px; }
+    pre { background: #f4f4f4; padding: 10px; }
+  </style>
+</head>
+
+<body>
+  <h2>Resume Optimization Agent</h2>
+
+  <h4>Job Description</h4>
+  <textarea id="jd"></textarea>
+
+  <h4>Resume</h4>
+  <textarea id="resume"></textarea>
+
+  <button onclick="analyzeJD()">Analyze JD</button>
+
+  <h4>JD Analysis (Editable)</h4>
+  <textarea id="analysis"></textarea>
+
+  <button onclick="approve()">Approve & Rewrite</button>
+
+  <h4>Optimized Resume</h4>
+  <pre id="output"></pre>
+
+  <h4>Match Score</h4>
+  <pre id="score"></pre>
+
+<script>
+let resumeId = null;
+
+async function analyzeJD() {
+  const res = await fetch("http://127.0.0.1:8000/optimize-resume", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      user_id: "sudarshan",
+      job_description: document.getElementById("jd").value,
+      resume_text: document.getElementById("resume").value
+    })
+  });
+
+  const data = await res.json();
+  resumeId = data.resume_id;
+  document.getElementById("analysis").value =
+    JSON.stringify(data.jd_analysis, null, 2);
+}
+
+async function approve() {
+  const editedAnalysis =
+    JSON.parse(document.getElementById("analysis").value);
+
+  const res = await fetch(
+    `http://127.0.0.1:8000/approve/${resumeId}`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(editedAnalysis)
+    }
+  );
+
+  const data = await res.json();
+  document.getElementById("output").innerText =
+    data.optimized_resume;
+  document.getElementById("score").innerText =
+    data.match_score;
+}
+</script>
+</body>
+</html>
