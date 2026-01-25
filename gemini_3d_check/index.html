@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gesture Particle System</title>
+    <style>
+        body { margin: 0; overflow: hidden; background: #000; font-family: sans-serif; }
+        #ui { position: absolute; top: 20px; left: 20px; color: white; pointer-events: none; }
+        video { transform: scaleX(-1); position: absolute; bottom: 20px; right: 20px; width: 200px; border: 2px solid #555; }
+    </style>
+</head>
+<body>
+    <div id="ui">
+        <h1>Hand Particle Controller</h1>
+        <p>Open Palm: Flower | Victory: Heart | Pinch: Saturn | Fist: Fireworks</p>
+        <div id="status">Loading AI Models...</div>
+    </div>
+    <video id="webcam" autoplay playsinline></video>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "mediapipe": "https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"
+            }
+        }
+    </script>
+
+    <script type="module">
+        import * as THREE from 'three';
+
+        // --- CONFIG & STATE ---
+        const PARTICLE_COUNT = 15000;
+        let currentShape = 'sphere';
+        let morphProgress = 0;
+
+        // --- THREE.JS SETUP ---
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({ antialias: true });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        document.body.appendChild(renderer.domElement);
+        camera.position.z = 5;
+
+        // --- SHAPE GENERATORS ---
+        const getSphere = () => {
+            const arr = new Float32Array(PARTICLE_COUNT * 3);
+            for(let i=0; i<PARTICLE_COUNT; i++) {
+                const phi = Math.acos(-1 + (2 * i) / PARTICLE_COUNT);
