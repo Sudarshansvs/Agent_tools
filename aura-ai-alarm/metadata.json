@@ -1,0 +1,5 @@
+{
+  "name": "Aura AI Alarm",
+  "description": "A smart alarm clock application that uses Gemini AI to generate personalized, false positive wake-up messages based on user goals.",
+  "requestFramePermissions": []
+}
