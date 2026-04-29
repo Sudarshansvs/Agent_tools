@@ -1,0 +1,122 @@
+Sudarshan Seshabattar
+Mobile: (+91) 9966393536 | Email: sudarshanseshabattar@gmail.com | LinkedIn: https://www.linkedin.com/in/
+sudarshan-seshabattar-17ba64175/ | Github: https://github.com/Sudarshansvs | Address:Uppal, Hyderabad - 500088
+PROFILE SUMMARY
+Detail-oriented Senior Systems Engineer with 3 years of experience in enhancing system performance and scalability in
+complex environments. Expertise in automating operational tasks, optimising resource utilisation, and implementing
+monitoring systems to proactively manage issues. Proven collaboration with development teams to design resilient
+software and streamline deployment processes, ensuring high system observability while providing on call support and
+incident management. Available for Immediate joining.Skilled in CI/CD (Jenkins, Git), containerisation (Docker,
+Kubernetes), and infrastructure automation, with a strong background in Python and API development. Experienced in
+monitoring, performance optimisation, and ensuring high availability using tools like CloudWatch, along with working
+knowledge of MongoDB, PostgreSQL, and Terraform.
+EXPERIENCE
+• Software Development Senior Analyst | Accenture Jan 2025 - Present
+Agentic AI POC – SyncOps (Employee Services) (Senior Software Engineer)
+• Architected and deployed scalable cloud infrastructure for an AI-driven automation POC, ensuring high availability
+and seamless API integration for employee service workflows.
+• Optimized cloud-based deployment pipelines and implemented orchestration, improving system performance by
+10% and ensuring scalable application integrations.
+• Designed a robust, extensible pipeline architecture using FastAPI, minimising deployment bottlenecks and
+maintaining continuous uptime for dynamic, multi-step task execution.
+Generative AI Initiative for HealthCare Client (Senior Software Engineer)
+• Built and maintained highly available serverless infrastructure utilising AWS Lambda, S3, and DynamoDB,
+successfully integrating complex enterprise workflows without service disruption.
+• Engineered and managed fully automated CI/CD pipelines using ArgoCD and Tekton, increasing deployment
+frequency by 10 % and ensuring reproducibility, auditability, and secure releases.
+• Enhanced system resilience and optimised data flow by implementing Python-based asynchronous task
+management, reducing processing latency by 15%
+• Senior Systems Engineer | Infosys Mar 2024 - Jan 2025
+SRE Engineer
+• Led the creation of advanced automation utilities and tools using Python and frameworks like Django, enabling
+scalable operational support.
+• Designed and implemented Jenkins pipelines for automating build, test, and deployment processes, reducing
+manual intervention and accelerating delivery cycles.
+• Integrated GitHub repositories with Jenkins to trigger automated builds upon code commits or pull requests,
+ensuring smooth CI/CD processes.
+• Enhanced pipeline efficiency by integrating tools such as SonarQube and HashiCorp Vault for security scanning
+and secrets management.
+• Manage Linux servers, including performance tuning, disk space monitoring, and software installation.
+• Configure and manage user accounts, permissions, and security policies in AWS.
+• Utilise Splunk for aggregating logs from multiple services, enabling rapid root-cause analysis during incidents.
+• Set up tools like Prometheus and Grafana to monitor critical metrics, such as latency, request rates, and error counts
+for mapping APIs and services.
+• Create real-time dashboards for tracking performance, and setting up alerts for anomalies, like service downtime or
+degraded performance.
+• Resolved high-priority production incidents using tools like PagerDuty and Splunk, conducting root cause analysis
+and recommending preventive measures.
+• Streamline data ingestion pipelines that handle real-time traffic updates, POI (Point of Interest) updates, and
+satellite imagery.
+• Provide feedback and tools to ensure that new features are built with reliability and scalability in mind while
+meeting SLA’s, SLO’s effectively.
+• Act as a first responder during outages, performing rapid diagnosis and resolution to restore services and highly
+proficient in Incident Management using PagerDuty.
+• Document incident summaries, root cause analysis (RCAs), and action items after an outage or failure.Resolved
+high-priority production incidents using tools like PagerDuty and Splunk, conducting root cause analysis and
+recommending preventive measures.
+• Systems Engineer | Infosys Mar 2022 - Feb 2024
+• Integrated SonarQube into Jenkins CI pipelines to automatically analyze source code for vulnerabilities, and
+configured monitoring tools to trigger real-time alerts for failed builds or deployments.
+• Authored Python and Shell scripts to automate infrastructure management, including resource provisioning, log
+cleanup, and proactive system health monitoring.
+• Provisioned and consistently replicated staging, development, and production environments utilizing Terraform
+modules to enhance infrastructure-as-code (IaC) maturity.
+• Collaborated with development teams using Git for branch management, code reviews, and executing rapid
+rollbacks during deployment failures.
+• Authored comprehensive runbooks and maintained centralized Confluence documentation to streamline incident
+response and routine operational workflows.
+• Engineered data extraction scripts for MongoDB, translating complex server outputs into readable formats to
+increase accessibility for cross-functional teams.
+• Graduate Engineer Trainee | Amalgam Steel Pvt Ltd Mar 2021 - Mar 2022
+Control Room Engineer & Shift Engineer
+• Control Room in-charge and Operation in-charge.
+• Minimise wastage and maximise production.
+PROJECTS
+Project: Agentic AI Document & Email Automator
+Skills: Python, FastAPI, Streamlit, and LLMs (Ollama)
+Summary: Developed a full-stack Agentic AI system using FastAPI, Streamlit, and LLMs (Ollama) to enable
+autonomous document processing and email automation. Implemented agentic workflows using LangChain and
+LangGraph to support multi-step reasoning, tool usage, and decision-making. Designed and exposed LLM-based APIs
+aligned with OpenAI standards for structured prompting, context handling, and orchestration. Built a scalable hybrid
+data architecture using MongoDB and PostgreSQL to ensure efficient, secure, and reliable data management.
+Project: YouTube short Automation
+Skills: Python, FastAPI, Moviepy
+Summary: Leveraged Generative AI to build an automated short video generation pipeline capable of
+producing 30-second videos from skeletal prompts. The system dynamically enriches these prompts at runtime by
+integrating specific keywords from predefined categories (such as genre and theme) to drive the autonomous creation of
+audio, story, and visual content, demonstrating expertise in GenAI integration and automated content generation
+Project: RAG Based Invoice Parser
+Skills: Python, GenAI ,AWS - Boto3
+Summary: Invoice parser that utilizes AI to streamline invoice and categorize the information into predefined
+formats. This system will analyze invoice, extract relevant data, and assign points based on predefined criteria to check
+if the invoice is valid or not. Simplify the verification process by quickly summarizing each invoice and providing
+insights of product, price and other manufacture information.
+SKILLS
+Programming & Backend Development: Python, FastAPI, Django, REST API Development, Git
+Artificial Intelligence & Generative AI: LangGraph, LangChain, OpenAI API, Large Language Models (LLMs),
+Prompt Engineering, AI Workflow Automation
+Databases & Cloud: MongoDB, PostgreSQL, AWS (S3, Lambda, EKS, RDS, IAM)
+Tools & Development Environment: Postman, Jira, Visual Studio Code, Anaconda, Google Colab, AWS EC2, VPC,
+S3, SonarQube, Devops, Kubernetes, Docker, Linux, Prometheus, Grafana, Splunk, MongoDB, PagerDuty and SDLC.
+EDUCATION
+• M.Tech (Online), Data Science & Artificial Intelligence (Nov 2025 - Nov 2027)
+Indian Institute of Information Technology - Dharwad
+• B.Tech, Mechanical Engineering (June 2016 - Sept 2020)
+Vignana Bharathi Institute of technology - Hyderabad
+ACHIEVEMENTS & AWARDS
+• AI Tech Week Award - Accenture , 2026 February
+• Star Of the Month - Accenture , 2025 October
+• Rise Insta Award Winner for Best Employee - Infosys, 2024
+• Led cross-functional teams in Agile sprints, ensuring alignment between development, QA, and operations.
+• Resolved high-priority incidents within SLA timelines using tools like Splunk and PagerDuty, improving uptime by
+20%
+• Rise Insta Award Winner for Best Employee - Infosys, 2023
+• Gracias Award Winner - Infosys, 2022
+CERTIFICATIONS
+• AWS Cloud Practitioner
+• Infosys certified AWS Developer Associate
+• Infosys Certified AWS Cloud Practitioner
+• Infosys Certified Cloud Associate
+• Infosys Certified Django web Development
+• Machine Learning Specialisation from Coursera
+• Masters Diploma in Mechanical CADD

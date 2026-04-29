@@ -3,4 +3,14 @@ uvicorn
 pydantic
 python-multipart
 requests
-dotenv-python
+python-dotenv
+
+langchain
+langchain-huggingface
+langchain-chroma
+langchain-cohere
+langchain-community
+langchain-core
+langchain-openai
+langchain-text-splitters
+sentence_transformers
