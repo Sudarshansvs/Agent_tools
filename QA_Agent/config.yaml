@@ -1,0 +1,14 @@
+site_name: SITE_NAME
+
+url: https://****
+
+credentials:
+  username: SUERNAME
+  password: Passwroed
+
+checkpoints:
+  - Login to application
+  - Open latest jobs page
+  - Verify jobs are displayed
+  - Open first job
+  - Verify job details page loaded

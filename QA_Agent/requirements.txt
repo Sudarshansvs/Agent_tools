@@ -1,0 +1,4 @@
+playwright
+ollama
+pandas
+pyyaml
