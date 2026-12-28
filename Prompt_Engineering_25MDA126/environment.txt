@@ -1,0 +1,46 @@
+Assignment: Does Prompt Advice Really Work?
+
+Serial: 75
+Student ID: 25MDA126
+Name: Seshabattar Venkata Seetaramappa Sudarshan
+
+Task: squad2
+Assigned Model: llama3.2:3b
+Block: 3
+
+Date of runs: 23 December 2026
+
+Environment:
+Python: 3.12.0
+Operating System: macOS 26.7.3
+Architecture: arm64 (Apple Silicon)
+RAM: 16 GB unified memory
+
+Ollama:
+Ollama version: 0.40.25
+Model: llama3.2:3b
+Model size: 2.0 GB
+
+Python Libraries:
+pandas: 3.1.2
+datasets: 5.2.0
+requests: 2.34.2
+tqdm: 4.70.2
+matplotlib: 3.11.2
+reportlab: 5.2.0
+numpy: 2.5.5
+
+Execution:
+Platform: Local MacBook Air
+Pilot run: 240 generations
+Remaining run: 1200 generations
+Total generations: 1440
+Approximate total execution time: 9 minutes 21 seconds
+
+Notes:
+The experiment was executed locally using Ollama and the assigned
+llama3.2:3b model. The SQuAD v2 validation dataset was downloaded
+using the Hugging Face datasets library.
+
+AI tools were used to assist with code organization and implementation.
+All experiment outputs were generated through actual local Ollama runs.
